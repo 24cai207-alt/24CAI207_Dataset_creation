@@ -1,0 +1,101 @@
+TransactionID,Date,Product,Category,Quantity,UnitPrice,TotalAmount
+T1001,2026-02-03,Notebook,Stationery,13,5.0,65.0
+T1002,2026-04-24,Standing Desk,Furniture,3,350.0,1050.0
+T1003,2026-01-03,Gel Pens (Pack),Stationery,9,12.0,108.0
+T1004,2026-06-26,Mechanical Keyboard,Electronics,2,85.0,170.0
+T1005,2026-01-10,"Monitor 24""",Electronics,9,150.0,1350.0
+T1006,2026-05-22,Notebook,Stationery,10,5.0,50.0
+T1007,2026-02-02,"Monitor 24""",Electronics,7,150.0,1050.0
+T1008,2026-04-04,Wireless Mouse,Electronics,5,25.0,125.0
+T1009,2026-04-02,Wireless Mouse,Electronics,15,25.0,375.0
+T1010,2026-03-05,Ergonomic Chair,Furniture,11,200.0,2200.0
+T1011,2026-05-24,Mechanical Keyboard,Electronics,6,85.0,510.0
+T1012,2026-02-09,Gel Pens (Pack),Stationery,10,12.0,120.0
+T1013,2026-02-11,Ergonomic Chair,Furniture,14,200.0,2800.0
+T1014,2026-04-16,"Monitor 24""",Electronics,15,150.0,2250.0
+T1015,2026-03-27,Wireless Mouse,Electronics,10000,25.0,50000.0
+T1016,2026-06-21,Gel Pens (Pack),Stationery,13,12.0,156.0
+T1017,2026-02-10,Ergonomic Chair,Furniture,5,200.0,1000.0
+T1018,2026-01-10,Mechanical Keyboard,Electronics,7,85.0,595.0
+T1019,2026-02-21,Whiteboard,Office Supplies,4,45.0,180.0
+T1020,2026-03-20,Whiteboard,Office Supplies,6,45.0,270.0
+T1021,2026-01-07,Ergonomic Chair,Furniture,4,200.0,800.0
+T1022,2026-03-26,Ergonomic Chair,Furniture,7,200.0,1400.0
+T1023,2026-01-18,Standing Desk,Furniture,14,350.0,4900.0
+T1024,2026-06-14,Standing Desk,Furniture,6,350.0,2100.0
+T1025,2026-05-18,Gel Pens (Pack),Stationery,11,12.0,132.0
+T1026,2026-01-30,Notebook,Stationery,1,5.0,5.0
+T1027,2026-05-29,Standing Desk,Furniture,3,350.0,1050.0
+T1028,2026-01-28,Standing Desk,Furniture,1,350.0,350.0
+T1029,2026-03-22,Gel Pens (Pack),Stationery,6,12.0,72.0
+T1030,2026-05-11,Gel Pens (Pack),Stationery,10,12.0,120.0
+T1031,2026-05-28,Mechanical Keyboard,Electronics,7,85.0,595.0
+T1032,2026-01-12,Ergonomic Chair,Furniture,5,200.0,1000.0
+T1033,2026-05-14,Gel Pens (Pack),Stationery,1,12.0,12.0
+T1034,2026-04-21,Ergonomic Chair,Furniture,6,200.0,1200.0
+T1035,2026-03-26,Mechanical Keyboard,Electronics,11,85.0,935.0
+T1036,2026-02-01,Notebook,Stationery,11,5.0,55.0
+T1037,2026-03-21,Standing Desk,Furniture,9,350.0,3150.0
+T1038,2026-04-14,Gel Pens (Pack),Stationery,6,12.0,72.0
+T1039,2026-02-02,Standing Desk,Furniture,-10,350.0,-250.0
+T1040,2026-06-20,Ergonomic Chair,Furniture,7,200.0,1400.0
+T1041,2026-02-14,Gel Pens (Pack),Stationery,11,12.0,132.0
+T1042,2026-05-21,Standing Desk,Furniture,7,350.0,2450.0
+T1043,2026-03-15,Wireless Mouse,Electronics,5,25.0,125.0
+T1044,2026-05-29,Ergonomic Chair,Furniture,7,200.0,1400.0
+T1045,2026-04-24,Notebook,Stationery,8,5.0,40.0
+T1046,2026-02-24,Whiteboard,Office Supplies,11,45.0,495.0
+T1047,2026-02-13,Whiteboard,Office Supplies,13,45.0,585.0
+T1048,2026-05-12,Mechanical Keyboard,Electronics,5,85.0,425.0
+T1049,2026-03-02,Notebook,Stationery,2,5.0,10.0
+T1050,2026-02-20,Standing Desk,Furniture,4,350.0,1400.0
+T1051,2026-01-12,"Monitor 24""",Electronics,1,150.0,150.0
+T1052,2026-06-06,Ergonomic Chair,Furniture,8,200.0,1600.0
+T1053,2026-04-17,Mechanical Keyboard,Electronics,8,85.0,680.0
+T1054,2026-06-28,Ergonomic Chair,Furniture,12,200.0,2400.0
+T1055,2026-04-13,Gel Pens (Pack),Stationery,8,12.0,96.0
+T1056,2026-06-17,Ergonomic Chair,Furniture,3,200.0,600.0
+T1057,2026-01-28,Wireless Mouse,Electronics,15,25.0,375.0
+T1058,2026-02-15,Gel Pens (Pack),Stationery,4,12.0,48.0
+T1059,2026-05-23,Whiteboard,Office Supplies,1,45.0,45.0
+T1060,2026-02-01,Ergonomic Chair,Furniture,15,200.0,3000.0
+T1061,2026-04-29,Whiteboard,Office Supplies,3,45.0,135.0
+T1062,2026-04-24,Notebook,Stationery,13,5.0,65.0
+T1063,2026-05-21,Gel Pens (Pack),Stationery,14,12.0,168.0
+T1064,2026-02-10,Whiteboard,Office Supplies,15,45.0,675.0
+T1065,2026-03-08,Whiteboard,Office Supplies,8,45.0,360.0
+T1066,2026-06-13,Ergonomic Chair,Furniture,14,200.0,2800.0
+T1067,2026-05-14,Standing Desk,Furniture,13,350.0,4550.0
+T1068,2026-03-03,Whiteboard,Office Supplies,11,45.0,495.0
+T1069,2026-01-20,Standing Desk,Furniture,8,350.0,2800.0
+T1070,2026-03-11,Standing Desk,Furniture,4,350.0,1400.0
+T1071,2026-05-19,Notebook,Stationery,6,5.0,30.0
+T1072,2026-02-08,Mechanical Keyboard,Electronics,3,85.0,255.0
+T1073,2026-06-27,Ergonomic Chair,Furniture,7,200.0,9999999.0
+T1074,2026-02-24,"Monitor 24""",Electronics,12,150.0,1800.0
+T1075,2026-04-15,Mechanical Keyboard,Electronics,7,85.0,595.0
+T1076,2026-04-30,Notebook,Stationery,9,5.0,45.0
+T1077,2026-02-22,Gel Pens (Pack),Stationery,1,12.0,12.0
+T1078,2026-05-30,Gel Pens (Pack),Stationery,7,12.0,84.0
+T1079,2026-05-28,Wireless Mouse,Electronics,14,25.0,350.0
+T1080,2026-01-02,Gel Pens (Pack),Stationery,8,12.0,96.0
+T1081,2026-04-10,Notebook,Stationery,5,5.0,25.0
+T1082,2026-05-20,Gel Pens (Pack),Stationery,9,12.0,108.0
+T1083,2026-02-26,Ergonomic Chair,Furniture,8,200.0,1600.0
+T1084,2026-05-05,Standing Desk,Furniture,7,350.0,2450.0
+T1085,2026-03-28,Wireless Mouse,Electronics,7,25.0,175.0
+T1086,2026-02-12,Gel Pens (Pack),Stationery,12,0.01,144.0
+T1087,2026-02-02,Whiteboard,Office Supplies,15,45.0,675.0
+T1088,2026-04-11,Wireless Mouse,Electronics,15,25.0,375.0
+T1089,2026-06-14,Wireless Mouse,Electronics,2,25.0,50.0
+T1090,2026-04-29,Gel Pens (Pack),Stationery,3,12.0,36.0
+T1091,2026-03-08,"Monitor 24""",Electronics,1,150.0,150.0
+T1092,2026-02-24,Gel Pens (Pack),Stationery,6,12.0,72.0
+T1093,2026-03-28,Whiteboard,Office Supplies,6,45.0,270.0
+T1094,2026-04-18,Gel Pens (Pack),Stationery,5,12.0,60.0
+T1095,2026-01-21,Standing Desk,Furniture,14,350.0,4900.0
+T1096,2026-05-19,Whiteboard,Office Supplies,1,45.0,45.0
+T1097,2026-02-27,Wireless Mouse,Electronics,6,25.0,150.0
+T1098,2026-06-16,Mechanical Keyboard,Electronics,13,85.0,1105.0
+T1099,2026-01-08,Wireless Mouse,Electronics,13,25.0,325.0
+T1100,2026-01-06,Ergonomic Chair,Furniture,4,200.0,800.0

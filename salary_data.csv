@@ -1,0 +1,101 @@
+EmployeeID,JobTitle,Department,YearsExperience,EducationLevel,AnnualSalary
+E001,Senior Developer,Engineering,0,Masters,99012
+E002,Data Scientist,Data,4,High School,107087
+E003,UX Designer,Design,2,PhD,83520
+E004,Software Engineer,Engineering,2,Bachelors,91811
+E005,UX Designer,Design,19,High School,135195
+E006,Data Scientist,Data,22,PhD,-80000
+E007,Product Manager,Product,18,Masters,180261
+E008,Software Engineer,Engineering,24,Bachelors,187438
+E009,Marketing Specialist,Marketing,10,Masters,107547
+E010,Data Scientist,Data,24,Masters,192674
+E011,Senior Developer,Engineering,12,High School,133881
+E012,Sales Associate,Sales,19,Masters,154223
+E013,Software Engineer,Engineering,23,PhD,205785
+E014,Senior Developer,Engineering,12,High School,137044
+E015,HR Manager,Human Resources,20,Masters,154459
+E016,Data Scientist,Data,22,High School,168750
+E017,Data Scientist,Data,24,Masters,192307
+E018,Data Scientist,Data,3,PhD,121554
+E019,Product Manager,Product,20,Masters,177664
+E020,Sales Associate,Sales,11,Bachelors,104980
+E021,HR Manager,Human Resources,22,High School,147980
+E022,Data Analyst,Data,17,Bachelors,150677
+E023,Product Manager,Product,1,Masters,4500000
+E024,UX Designer,Design,7,Masters,106809
+E025,Software Engineer,Engineering,7,High School,121189
+E026,Sales Associate,Sales,12,Masters,114084
+E027,Data Scientist,Data,18,Masters,170483
+E028,Product Manager,Product,12,PhD,155340
+E029,HR Manager,Human Resources,4,Bachelors,78205
+E030,UX Designer,Design,17,Masters,145239
+E031,Marketing Specialist,Marketing,18,PhD,152930
+E032,Data Scientist,Data,4,PhD,122489
+E033,Software Engineer,Engineering,3,Bachelors,102280
+E034,Data Analyst,Data,25,PhD,214771
+E035,Senior Developer,Engineering,12,PhD,162763
+E036,Product Manager,Product,16,Masters,168064
+E037,Software Engineer,Engineering,21,High School,175169
+E038,UX Designer,Design,24,Masters,173592
+E039,Sales Associate,Sales,3,Masters,84123
+E040,Data Analyst,Data,14,High School,147830
+E041,HR Manager,Human Resources,16,Bachelors,122317
+E042,Senior Developer,Engineering,20,Masters,188789
+E043,UX Designer,Design,19,Bachelors,128504
+E044,Sales Associate,Sales,24,Bachelors,154837
+E045,UX Designer,Design,0,Masters,73005
+E046,Software Engineer,Engineering,3,Masters,121396
+E047,HR Manager,Human Resources,7,High School,81946
+E048,Senior Developer,Engineering,2,PhD,126369
+E049,Senior Developer,Engineering,24,Bachelors,178103
+E050,Product Manager,Product,17,Bachelors,152342
+E051,UX Designer,Design,19,PhD,154470
+E052,UX Designer,Design,24,Bachelors,157680
+E053,HR Manager,Human Resources,12,Masters,120177
+E054,UX Designer,Design,14,High School,110061
+E055,Data Scientist,Data,2,Masters,103344
+E056,UX Designer,Design,7,Bachelors,78117
+E057,Senior Developer,Engineering,22,High School,171750
+E058,Senior Developer,Engineering,1,Masters,100160
+E059,UX Designer,Design,7,Masters,103960
+E060,Product Manager,Product,6,Bachelors,115851
+E061,Product Manager,Product,7,PhD,146230
+E062,Marketing Specialist,Marketing,6,High School,75588
+E063,Marketing Specialist,Marketing,11,PhD,125735
+E064,Product Manager,Product,23,High School,183032
+E065,Senior Developer,Engineering,1,PhD,120931
+E066,Sales Associate,Sales,25,PhD,15000
+E067,Data Scientist,Data,6,PhD,131296
+E068,Marketing Specialist,Marketing,5,Masters,92579
+E069,Data Scientist,Data,2,PhD,126238
+E070,UX Designer,Design,3,High School,72684
+E071,UX Designer,Design,0,High School,62346
+E072,Data Scientist,Data,5,PhD,132956
+E073,Product Manager,Product,6,PhD,143785
+E074,Software Engineer,Engineering,5,PhD,125035
+E075,Marketing Specialist,Marketing,8,PhD,111673
+E076,Marketing Specialist,Marketing,22,PhD,165536
+E077,Data Scientist,Data,9,Bachelors,116958
+E078,UX Designer,Design,1,Masters,69936
+E079,Software Engineer,Engineering,18,PhD,185238
+E080,UX Designer,Design,5,High School,78320
+E081,Senior Developer,Engineering,5,High School,109749
+E082,Senior Developer,Engineering,21,Bachelors,170615
+E083,Senior Developer,Engineering,18,Bachelors,161485
+E084,Software Engineer,Engineering,19,High School,162868
+E085,UX Designer,Design,10,Masters,108346
+E086,Sales Associate,Sales,7,Masters,99484
+E087,Data Analyst,Data,21,Masters,186491
+E088,Sales Associate,Sales,24,High School,146152
+E089,Product Manager,Product,19,High School,157200
+E090,UX Designer,Design,6,Masters,91170
+E091,Sales Associate,Sales,2,Bachelors,64054
+E092,HR Manager,Human Resources,-5,PhD,108660
+E093,UX Designer,Design,22,Masters,163021
+E094,UX Designer,Design,0,Masters,75868
+E095,Senior Developer,Engineering,4,Masters,112891
+E096,Senior Developer,Engineering,23,Bachelors,176462
+E097,HR Manager,Human Resources,19,Bachelors,137757
+E098,Sales Associate,Sales,6,Masters,97280
+E099,Product Manager,Product,8,High School,113512
+E100,Marketing Specialist,Marketing,8,High School,82058
